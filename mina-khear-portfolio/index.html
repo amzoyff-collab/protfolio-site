@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مينا خير | مصمم جرافيك</title>
+<meta name="claude:search" content="معرض أعمال مصمم الجرافيك مينا خير: ثمبنيلات يوتيوب وبوسترات سوشيال ميديا. موقع من صفحة واحدة بأنيميشن وتكبير للتصاميم.">
+<meta name="description" content="مينا خير، مصمم جرافيك. ثمبنيلات يوتيوب وبوسترات سوشيال ميديا للمدرسين وصناع المحتوى.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="مينا خير | مصمم جرافيك">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1218;--card:#181c25;--line:#2a303c;--txt:#eeebe5;--muted:#a9adb8;--acc:#d6b175}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Alexandria,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1136px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:18px;padding-bottom:18px}
+header nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center}header nav a:hover{color:var(--acc)}header nav a{min-height:44px;display:inline-flex;align-items:center}
+#bar{position:fixed;top:0;right:0;left:0;height:4px;background:var(--acc);transform-origin:right;transform:scaleX(0);z-index:5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;border:2px solid var(--acc);font:700 16px Alexandria,sans-serif;cursor:pointer;background:transparent;color:var(--txt);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(214,177,117,.22)}
+.btn.solid,.btn[aria-pressed=true]{background:var(--acc);color:var(--bg)}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:40px;padding-bottom:80px}
+.hero>div{flex:1 1 420px;min-width:0}
+.hero h1{font-size:clamp(56px,10vw,108px);line-height:1.3;margin:8px 0;font-weight:900;animation:up .8s .15s both}
+.hero p{font-size:20px;line-height:1.9;color:var(--muted);max-width:520px}
+.in>*{animation:up .8s both}.in>p{animation-delay:.3s}.in>.row{animation-delay:.45s}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stack img{width:100%;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.5);animation:pop 1s both,float 6s ease-in-out infinite}
+.stack img:first-child{grid-column:1/-1}
+.stack img:nth-child(2){animation-delay:.2s,1s;aspect-ratio:1;object-fit:cover}
+.stack img:nth-child(3){animation-delay:.4s,2s;aspect-ratio:1;object-fit:cover}
+.marquee{overflow:hidden;direction:ltr;padding:12px 0;padding:22px 0;background:var(--card);border-block:1px solid var(--line)}
+.track{display:flex;width:max-content;animation:slide 40s linear infinite}.track img{height:150px;width:auto;margin-right:16px;border-radius:12px}
+h2{font-size:clamp(30px,5vw,42px);margin:0 0 28px}h3{margin:0 0 16px}
+section.wrap{padding-top:80px}
+.grid{columns:2 320px;column-gap:20px;margin-bottom:40px}.grid.three{columns:3 280px}
+.card{position:relative;display:block;width:100%;margin:0 0 20px;padding:0;border:0;border-radius:16px;overflow:hidden;background:var(--card);cursor:zoom-in;break-inside:avoid}
+.card img{width:100%;transition:transform .6s}.card:hover img,.card:focus-visible img{transform:scale(1.07)}
+.card span{position:absolute;inset:auto 0 0 0;padding:28px 16px 14px;font:700 16px Alexandria,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.9));transform:translateY(100%);transition:transform .35s}
+.card:hover span,.card:focus-visible span{transform:none}
+.js .reveal{opacity:0;translate:0 40px;transition:opacity .7s,translate .7s}.js .reveal.show{opacity:1;translate:none}
+.serv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.serv li{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:26px}.serv h3{color:var(--acc);font-size:20px}.serv p{margin:0;line-height:1.8;color:var(--muted)}
+footer.wrap{margin-top:96px;margin-bottom:48px}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:56px 24px;text-align:center}
+.cta .btn{background:var(--acc);color:var(--bg)}
+#box{position:fixed;inset:0;z-index:10;background:rgba(0,0,0,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px}
+#box[hidden]{display:none}#box img{max-height:calc(100% - 80px);width:auto;border-radius:12px;animation:pop .35s both}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+@keyframes pop{from{opacity:0;transform:scale(.85)}}
+@keyframes float{50%{translate:0 -14px}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header class="wrap"><strong style="font-size:22px">مينا خير</strong><nav><a href="#work">الأعمال</a><a href="#services">الخدمات</a><a href="#contact">تواصل</a></nav></header>
+<main>
+<div class="wrap hero">
+<div class="in"><div style="color:var(--acc);font-weight:700">مصمم جرافيك</div><h1>مينا خير</h1><p>بصمم ثمبنيلات وبوسترات للمدرسين وصناع المحتوى، تشد العين وتوصل الرسالة من أول نظرة.</p><div class="row"><a class="btn solid" href="#work">شوف أعمالي</a><a class="btn" href="https://wa.me/201128123609" target="_blank" rel="noopener">كلمني واتساب</a></div></div>
+<div class="stack"><img src="images/l.jpg" width="1600" height="884" alt="تصميم هنلعب بالكيمياء" ><img src="images/d.jpg" width="1196" height="1600" alt="تصميم بداية الحجز" ><img src="images/h.jpg" width="1592" height="1600" alt="تصميم الملعب هيولع" ></div>
+</div>
+<div class="marquee" aria-hidden="true"><div class="track"><img src="images/l.jpg" alt="" loading="lazy"><img src="images/b.jpg" alt="" loading="lazy"><img src="images/k.jpg" alt="" loading="lazy"><img src="images/d.jpg" alt="" loading="lazy"><img src="images/j.jpg" alt="" loading="lazy"><img src="images/e.jpg" alt="" loading="lazy"><img src="images/g.jpg" alt="" loading="lazy"><img src="images/i.jpg" alt="" loading="lazy"><img src="images/l.jpg" alt="" loading="lazy"><img src="images/b.jpg" alt="" loading="lazy"><img src="images/k.jpg" alt="" loading="lazy"><img src="images/d.jpg" alt="" loading="lazy"><img src="images/j.jpg" alt="" loading="lazy"><img src="images/e.jpg" alt="" loading="lazy"><img src="images/g.jpg" alt="" loading="lazy"><img src="images/i.jpg" alt="" loading="lazy"></div></div>
+<section class="wrap" id="work"><h2 class="reveal">أعمالي</h2>
+<div class="row reveal" role="group" aria-label="فلترة الأعمال" style="margin-bottom:28px"><button class="btn" data-f="all" aria-pressed="true">الكل</button><button class="btn" data-f="t" aria-pressed="false">ثمبنيلات</button><button class="btn" data-f="p" aria-pressed="false">بوسترات</button></div>
+<div data-group="t"><h3>ثمبنيلات يوتيوب</h3><div class="grid"><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم هنلعب بالكيمياء"><img src="images/l.jpg" width="1600" height="884" alt="تصميم هنلعب بالكيمياء" loading=lazy><span>هنلعب بالكيمياء</span></button><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم مقرر شهر مارس"><img src="images/m.jpg" width="719" height="400" alt="تصميم مقرر شهر مارس" loading=lazy><span>مقرر شهر مارس</span></button><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم الأهمية البيولوجية للمياه"><img src="images/k.jpg" width="1600" height="884" alt="تصميم الأهمية البيولوجية للمياه" loading=lazy><span>الأهمية البيولوجية للمياه</span></button><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم بداية الكيمياء العضوية"><img src="images/j.jpg" width="1600" height="884" alt="تصميم بداية الكيمياء العضوية" loading=lazy><span>بداية الكيمياء العضوية</span></button><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم الحصة التأسيسية"><img src="images/g.jpg" width="1600" height="900" alt="تصميم الحصة التأسيسية" loading=lazy><span>الحصة التأسيسية</span></button><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم طمنونا يا أزهر"><img src="images/f.jpg" width="1600" height="883" alt="تصميم طمنونا يا أزهر" loading=lazy><span>طمنونا يا أزهر</span></button><button type="button" class="card reveal" data-cat="t" aria-label="تكبير تصميم الليلة الأخيرة"><img src="images/c.jpg" width="1600" height="900" alt="تصميم الليلة الأخيرة" loading=lazy><span>الليلة الأخيرة</span></button></div></div>
+<div data-group="p"><h3>بوسترات سوشيال ميديا</h3><div class="grid three"><button type="button" class="card reveal" data-cat="p" aria-label="تكبير تصميم الكورس التأسيسي"><img src="images/b.jpg" width="1600" height="1600" alt="تصميم الكورس التأسيسي" loading=lazy><span>الكورس التأسيسي</span></button><button type="button" class="card reveal" data-cat="p" aria-label="تكبير تصميم بداية الحجز"><img src="images/d.jpg" width="1196" height="1600" alt="تصميم بداية الحجز" loading=lazy><span>بداية الحجز</span></button><button type="button" class="card reveal" data-cat="p" aria-label="تكبير تصميم فتح باب الحجز"><img src="images/e.jpg" width="1080" height="1350" alt="تصميم فتح باب الحجز" loading=lazy><span>فتح باب الحجز</span></button><button type="button" class="card reveal" data-cat="p" aria-label="تكبير تصميم تحضير الهيدروكربونات"><img src="images/i.jpg" width="1196" height="1600" alt="تصميم تحضير الهيدروكربونات" loading=lazy><span>تحضير الهيدروكربونات</span></button><button type="button" class="card reveal" data-cat="p" aria-label="تكبير تصميم مراجعة الفصل التالت"><img src="images/a.jpg" width="1279" height="1600" alt="تصميم مراجعة الفصل التالت" loading=lazy><span>مراجعة الفصل التالت</span></button><button type="button" class="card reveal" data-cat="p" aria-label="تكبير تصميم الملعب هيولع"><img src="images/h.jpg" width="1592" height="1600" alt="تصميم الملعب هيولع" loading=lazy><span>الملعب هيولع</span></button></div></div>
+</section>
+<section class="wrap" id="services"><h2 class="reveal">بقدم إيه</h2><ul class="serv"><li class="reveal"><h3>ثمبنيلات يوتيوب</h3><p>صورة واضحة وعنوان كبير يخلي الفيديو يتشاف ويتضغط عليه.</p></li><li class="reveal"><h3>بوسترات سوشيال</h3><p>إعلانات حجز وكورسات ومراجعات بشكل ملفت.</p></li><li class="reveal"><h3>عناوين عربي</h3><p>تكوين العنوان بحيث يبقى هو بطل التصميم.</p></li><li class="reveal"><h3>دمج وتعديل الصور</h3><p>خلفية وإضاءة تناسب فكرة الإعلان.</p></li></ul></section>
+</main>
+<footer class="wrap" id="contact"><div class="cta reveal"><h2>عندك كورس أو فيديو جديد؟</h2><a class="btn" href="https://wa.me/201128123609" target="_blank" rel="noopener">واتساب&nbsp;<span dir="ltr">01128123609</span></a></div></footer>
+<div id="box" role="dialog" aria-modal="true" aria-label="عرض التصميم" hidden><img alt=""><div class="row"><button class="btn" id="prev">السابق</button><button class="btn solid" id="close">إغلاق</button><button class="btn" id="next">التالي</button></div></div>
+<script>
+document.documentElement.classList.add('js');
+const all=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.08});
+all('.reveal').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;document.getElementById('bar').style.transform='scaleX('+(m>0?scrollY/m:0)+')'},{passive:true});
+all('[data-f]').forEach(b=>b.onclick=()=>{all('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));all('[data-group]').forEach(g=>{g.hidden=b.dataset.f!=='all'&&g.dataset.group!==b.dataset.f;g.animate([{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'none'}],500)})});
+const box=document.getElementById('box'),big=box.querySelector('img');let list=[],i=0,last;
+const show=n=>{i=(n+list.length)%list.length;const s=list[i].querySelector('img');big.src=s.src;big.alt=s.alt};
+all('.card').forEach(c=>c.onclick=()=>{list=all('.card').filter(x=>x.offsetParent);last=c;box.hidden=false;show(list.indexOf(c));document.getElementById('close').focus()});
+const shut=()=>{box.hidden=true;last&&last.focus()};
+document.getElementById('close').onclick=shut;document.getElementById('next').onclick=()=>show(i+1);document.getElementById('prev').onclick=()=>show(i-1);
+box.onclick=e=>{if(e.target===box)shut()};
+addEventListener('keydown',e=>{if(box.hidden)return;if(e.key==='Escape')shut();if(e.key==='ArrowLeft')show(i+1);if(e.key==='ArrowRight')show(i-1)});
+</script>
+</body>
+</html>
